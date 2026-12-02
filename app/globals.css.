@@ -1,0 +1,36 @@
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f8f5;
+  color: #18372b;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1, h2, h3 {
+  color: #075b43;
+}
+
+input {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 100%;
+}
+
+button {
+  background: #075b43;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+}
